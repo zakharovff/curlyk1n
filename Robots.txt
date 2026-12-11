@@ -1,2 +1,2 @@
 User-agent: *
-Allow: https://tootoday.ru
+Allow: https://curlyk1n.ru
