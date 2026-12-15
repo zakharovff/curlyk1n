@@ -2,6 +2,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="yandex-verification" content="610dada166c14f3d"/>
+    <meta name="google-site-verification" content="tHyA9VOBIWcoDWiVwTWLsRQ7Fv9Mt9h5_uOuWtRGByE" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
     <meta name="description" content="Curlyk1n - музыкальный коллектив из Москвы, создающий уникальный электронный звук. Слушайте нашу музыку на всех популярных стриминговых платформах.">
     <meta name="keywords" content="Curlyk1n, музыкальная группа, электронная музыка, Ambient, Dubstep, D'n'B, Drum, Bass, Hardcore">
