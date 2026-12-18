@@ -1,2 +1,3 @@
 User-agent: *
 Allow: https://curlyk1n.ru
+Sitemap: sitemap.xml
